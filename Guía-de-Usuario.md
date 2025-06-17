@@ -80,3 +80,9 @@ Bienvenido a la guía de usuario de **Level Maker** Motor ligero para videojuego
     | Boton `esc` | Salir del modo juego |
 
 ---
+
+## 📬 Contacto
+
+Si tienes algún problema o sugerencia, puedes abrir un [issue](https://github.com/RacoonByte01/level-maker/issues) en el repositorio.
+
+---
