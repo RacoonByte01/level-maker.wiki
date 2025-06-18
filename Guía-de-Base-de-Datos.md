@@ -56,8 +56,8 @@ services:
 2.  Crear y usar la base de datos:
 
     ```sh
-    create database <nombre-base-de-datos>
-    use <nombre-base-de-datos>
+    create database <nombre-base-de-datos>;
+    use <nombre-base-de-datos>;
     ```
 
 3.  Crear las tablas:
