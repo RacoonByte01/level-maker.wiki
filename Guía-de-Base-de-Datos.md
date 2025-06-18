@@ -58,7 +58,7 @@ mariadb -u'<usuario>' -p'<contraseña>' -t
 ```
 ---
 
-## Crear las tablas y la base de datos
+## ➕ Crear las tablas y la base de datos
 
 1.  Crear y usar la base de datos:
 
