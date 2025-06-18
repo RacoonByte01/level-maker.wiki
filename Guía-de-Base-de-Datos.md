@@ -11,9 +11,9 @@ El proyecto fue testeado con **MariaDB**, pero funciona con cualquier base de da
 
 1.  Instalar la versión de **[MariaDB](https://hub.docker.com/r/bitnami/mariadb)** deseada:
 
-    ```sh
-    docker pull bitnami/mariadb
-    ```
+```sh
+docker pull bitnami/mariadb
+```
 
 2.  Crear el contenedor con dicha imagen:
 
