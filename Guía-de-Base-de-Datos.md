@@ -56,8 +56,9 @@ Acceder a la bash del contenedor:
     docker exec -it mariadb-level-maker bash
     mariadb -u'<usuario>' -p'<contraseña>' -t
     ```
+---
 
-## Crear las tablas
+## Crear las tablas y la base de datos
 
 1.  Crear y usar la base de datos:
 
