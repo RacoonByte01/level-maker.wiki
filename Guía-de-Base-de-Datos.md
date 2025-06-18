@@ -28,6 +28,8 @@ El proyecto fue testeado con **MariaDB**, pero funciona con cualquier base de da
 
     > Poner el `usuario` y `contraseña` deseada
 
+---
+
 ### Docker Compose
 
 Crear el archivo `docker-compose.yml`:
@@ -44,23 +46,27 @@ services:
             - MARIADB_ROOT_PASSWORD: "<contraseña>"
 ```
 
-### Editar el contenedor e insertar las tablas
+---
 
-1.  Acceder a la bash del contenedor:
+### Editar el contenedor
+
+Acceder a la bash del contenedor:
 
     ```sh
     docker exec -it mariadb-level-maker bash
     mariadb -u'<usuario>' -p'<contraseña>' -t
     ```
 
-2.  Crear y usar la base de datos:
+## Crear las tablas
 
-    ```sh
+1.  Crear y usar la base de datos:
+
+    ```sql
     create database <nombre-base-de-datos>;
     use <nombre-base-de-datos>;
     ```
 
-3.  Crear las tablas:
+2.  Crear las tablas:
 
     ```sql
     CREATE TABLE USUARIOS(
