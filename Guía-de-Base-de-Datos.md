@@ -52,10 +52,10 @@ services:
 
 Acceder a la bash del contenedor:
 
-    ```sh
-    docker exec -it mariadb-level-maker bash
-    mariadb -u'<usuario>' -p'<contraseña>' -t
-    ```
+```sh
+docker exec -it mariadb-level-maker bash
+mariadb -u'<usuario>' -p'<contraseña>' -t
+```
 ---
 
 ## Crear las tablas y la base de datos
